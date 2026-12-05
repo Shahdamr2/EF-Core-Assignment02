@@ -8,7 +8,7 @@ namespace EventHub.Models
     {
         public int Id { get; set; }
 
-        public string Biography { get; set; }
+        public string Biography { get; set; } = null!;
 
         public string? Website { get; set; }
 
@@ -18,6 +18,6 @@ namespace EventHub.Models
         public int OrganizerId { get; set; }
 
         // Navigation Property
-        public Organizer Organizer { get; set; }
+        public Organizer Organizer { get; set; } = null!;
     }
 }

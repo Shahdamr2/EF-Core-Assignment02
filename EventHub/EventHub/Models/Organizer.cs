@@ -13,7 +13,7 @@ namespace EventHub.Models
 
         [Required]
         [MaxLength(100)]
-        public string Name { get; set; }
+        public string Name { get; set; } = null!;
 
         [MaxLength(150)]
         public string? CompanyName { get; set; }
@@ -21,10 +21,10 @@ namespace EventHub.Models
         public bool IsVerified { get; set; }
 
         // One-to-One
-        public OrganizerProfile Profile { get; set; }
+        public OrganizerProfile Profile { get; set; } = null!;
 
         // One-to-Many
-        public ICollection<Event> Events { get; set; }
+        public ICollection<Event> Events { get; set; } = null!;
     }
 
 }

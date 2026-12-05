@@ -8,9 +8,9 @@ namespace EventHub.Models
     {
         public int Id { get; set; }
 
-        public string Title { get; set; }
+        public string Title { get; set; } = null!;
 
-        public string Description { get; set; }
+        public string Description { get; set; } = null!;
 
         public DateTime StartDate { get; set; }
 
@@ -22,6 +22,6 @@ namespace EventHub.Models
         public int OrganizerId { get; set; }
 
         // Navigation Property
-        public Organizer Organizer { get; set; }
+        public Organizer Organizer { get; set; } = null!;
     }
 }

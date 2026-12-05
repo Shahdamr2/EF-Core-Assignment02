@@ -14,28 +14,28 @@ namespace EventHub.Models
 
         [Required]
         [MaxLength(150)]
-        public string FullName { get; set; }
+        public string FullName { get; set; } = null!;
 
         [Required]
         [MaxLength(200)]
-        public string Email { get; set; }
+        public string Email { get; set; } = null!;
 
         [Required]
         [MaxLength(150)]
-        public string Street { get; set; }
+        public string Street { get; set; } = null!;
 
         [Required]
         [MaxLength(100)]
-        public string City { get; set; }
+        public string City { get; set; } = null!;
 
         [Required]
         [MaxLength(100)]
-        public string Country { get; set; }
+        public string Country { get; set; } = null!;
 
         [Required]
         [MaxLength(20)]
         [Column("ZipCode")]
-        public string PostalCode { get; set; }
+        public string PostalCode { get; set; } = null!;
 
         [NotMapped]
         public string FullAddress =>

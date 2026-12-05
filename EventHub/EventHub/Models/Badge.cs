@@ -18,6 +18,6 @@ namespace EventHub.Models
         public int AttendeeId { get; set; }
 
         // Navigation Property
-        public Attendee Attendee { get; set; }
+        public Attendee Attendee { get; set; } = null!;
     }
 }
