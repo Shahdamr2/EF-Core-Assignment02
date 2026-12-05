@@ -20,7 +20,7 @@ namespace EventHub.Data
             DbContextOptionsBuilder optionsBuilder)
         {
             optionsBuilder.UseSqlServer(
-                "Server=.;Database=EventHubDB;Trusted_Connection=True;TrustServerCertificate=True;");
+                "Server=localhost\\SQLEXPRESS04;Database=EventHubDB;Trusted_Connection=True;TrustServerCertificate=True;");
         }
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
