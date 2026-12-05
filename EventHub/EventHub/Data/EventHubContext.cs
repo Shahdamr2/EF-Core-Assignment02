@@ -27,15 +27,19 @@ namespace EventHub.Data
         {
             base.OnModelCreating(modelBuilder);
 
-            modelBuilder.ApplyConfiguration(
-                new OrganizerProfileConfiguration());
+            modelBuilder.ApplyConfiguration(new OrganizerProfileConfiguration());
+            modelBuilder.ApplyConfiguration(new EventConfiguration());
 
-            modelBuilder.ApplyConfiguration(
-                new EventConfiguration());
+            modelBuilder.Entity<Badge>(b =>
+            {
+                b.HasOne(x => x.Attendee)
+                 .WithOne(a => a.Badge)
+                 .HasForeignKey<Badge>(x => x.AttendeeId)
+                 .IsRequired();
 
-            modelBuilder.ApplyConfiguration(
-                new BadgeConfiguration());
+                b.HasIndex(x => x.BadgeNumber)
+                 .IsUnique();
+            });
         }
     }
 }
-
